@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env*.local
+README.md
+DEPLOYMENT.md
+*.md
+.DS_Store
+npm-debug.log*
+coverage
+.vercel
